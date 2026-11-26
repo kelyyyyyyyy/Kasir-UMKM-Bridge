@@ -1,0 +1,5 @@
+target/
+out/
+keluaran/
+*.class
+__pycache__/
